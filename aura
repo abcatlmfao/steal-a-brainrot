@@ -1,0 +1,1747 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Rob Brainrot 2 Online Game 🕹️ Play Now</title>
+<style>
+  body {
+            color: #ededed;
+            background-color: #000;
+            border: none;
+            margin: 0;
+            font-family: sans-serif;
+                        overflow-x: hidden;
+                    }
+
+        h1 {
+            font-size: 1.8em;
+            font-family: sans-serif;
+            line-height: 1.167em
+        }
+
+        h1,
+        h1 a,
+        h1 a:visited {
+            color: #f4f4f4;
+        }
+
+        h2 {
+            color: #f4f4f4;
+            line-height: 1em;
+        }
+
+    
+	header {
+		height: 60px;
+	}
+
+
+        p {
+            line-height: 1.8em;
+        }
+
+        .boxInner2,
+        .boxInner3 {
+            height: 208px;
+            width: 180px;
+            background: #2a2a2a;
+            color: #fff;
+            min-height: 208px;
+            min-width: 180px;
+            contain: layout style;
+        }
+
+
+        .boxInner2 a,
+        .boxInner3 a {
+            color: #626262
+        }
+
+        .boxInner,
+        .boxInner2,
+        .boxInner3 {
+            margin: 4px 5px 12px;
+			border-radius: 10px;
+            position: relative;
+        }
+
+        .boxInner3 img {
+            border-radius: 5px;
+        }
+
+        .titleBox {
+            bottom: 0;
+            width: 170px;
+            background-color: #1e1e1e;
+            border-radius: 0 0 10px 10px;
+            font: 15px 'Lucida Sans', sans-serif;
+            padding: 5px;
+            overflow: hidden;
+            position: absolute;
+            color: #eee;
+        }
+
+        a {
+            text-decoration: none;
+            color: #ededed;
+        }
+
+        .morelinks a {
+            font-weight: 600;
+            font-size: 15px !important;
+        }
+
+        #items li,
+        .navlink,
+        .navlink a,
+        ul.tabs li {
+            display: inline-block
+        }
+
+        .logo {
+            padding: 15px;
+        }
+
+        .logo a {
+            font-size: 20px;
+            color: #ffc600;
+            font-weight: 700;
+        }
+
+        ::placeholder {
+            color: #cbcbcb;
+        }
+
+        #content {
+            text-align: center;
+            background: #000;
+        }
+
+        ol,
+        ul {
+            padding: 0;
+        }
+		
+		.favorite{
+		    font-size: 30px;
+			padding-right: 10px;
+		
+		}
+     .boxInner2 img {
+                border-radius: 10px 10px 0 0;
+				    aspect-ratio: 1 / 1;
+                width: 180px;
+                height: auto;
+                background-color: #2a2a2a;
+        }
+
+.right-button {
+    right: 0;
+	margin: 175px -20px;
+    display: inline-block;
+    background-color: #000;
+    width: 3em;
+    height: 3em;
+    border: .5em solid #f9f9f9;
+    border-radius: 50%;
+    margin-left: 1.5em
+}
+
+
+
+.vote-tooltip {
+    position: absolute;
+    padding: 8px 12px;
+    border-radius: 4px;
+    font-size: 14px;
+    z-index: 1000;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.2);
+    display: none;
+    /* Position it relative to the score-button */
+    top: -40px;
+    left: 50%;
+    transform: translateX(-50%);
+    white-space: nowrap;
+}
+
+.vote-tooltip-error {
+    background: #454545;
+    color: white;
+}
+
+.vote-tooltip-success {
+    background: #4CAF50;
+    color: white;
+}
+
+.vote-tooltip-error:after {
+    content: '';
+    position: absolute;
+    bottom: -5px;
+    left: 50%;
+    transform: translateX(-50%);
+    border-left: 5px solid transparent;
+    border-right: 5px solid transparent;
+    border-top: 5px solid #454545;
+}
+
+.vote-tooltip-success:after {
+    content: '';
+    position: absolute;
+    bottom: -5px;
+    left: 50%;
+    transform: translateX(-50%);
+    border-left: 5px solid transparent;
+    border-right: 5px solid transparent;
+    border-top: 5px solid #4CAF50;
+}
+
+@media screen and (min-width:610px) {
+	p.agelimit,p.extlink {
+		margin-top: 150px;
+		margin-left: -300px;
+		color: #fff;
+	}
+}
+@media (min-width: 610px) and (max-width: 1111px) {
+	p.agelimit,p.extlink {
+		margin-top: 0px;
+		margin-left: 0px;
+		color: #fff;
+	}
+}
+
+
+.score-button {
+    position: relative; /* Needed for absolute positioning of tooltip */
+}
+
+
+	 #description ul,
+        #description ol {
+			line-height: 1.8em;
+            padding: 5px 30px;
+        }
+       #content {
+            text-align: center;
+            background: #000;
+        }
+div#howto ul {
+    padding-left: 30px;
+}
+
+        .tag-carousel {
+            margin: auto auto;
+            padding: 15px;
+            position: relative;
+        }
+
+        .tag-carousel2 {
+            width: 90%;
+			height: 272px;
+			 min-height: 272px;                                                                                                                           
+			contain: layout style; 
+        }
+		.gamehead{
+			    display: flex;
+			justify-content: space-between;
+				background-color: #0c0c0c;
+			padding-left: 10px;
+			 border: 1px solid rgb(101 101 101 / 15%);
+		}
+        .score-button {
+            display: none;
+        }
+
+        .slider,
+        .slider2 {
+            display: flex;
+            width: 100%;
+            overflow: hidden;
+			     min-height: 220px;
+        }
+
+        span.sf.alignleft {
+            font-weight: 700;
+            font-size: 1.5em;
+            padding: 10px;
+        }
+
+        .alignleft {
+            float: left;
+        }
+
+        ul.tags {
+            list-style: none;
+        }
+
+        a.moreless.more {
+            display: flex;
+            margin: 10px 0;
+        }
+
+        #playgame {
+            justify-content: center;
+            display: grid;
+            margin: 20px 0;
+        }
+
+        #how-to p,
+        #description p {
+            max-width: 75%;
+            color: #e4e4e4;
+            line-height: 1.8em;
+        }
+
+        .as,
+		.dda,
+        .as2 {
+            text-align: center;
+        }
+
+
+        ul#breadcrumb {
+            display: inline-flex;
+            list-style: none;
+            padding: 15px;
+			margin-top: 0px;
+            font-size: 15px;
+            display: flex;
+            flex-flow: wrap;
+        }
+
+        ul#breadcrumb li+li:before {
+            padding: 5px;
+            color: #13aeff;
+            content: "/\00a0";
+        }
+
+           .playbutton {
+            align-items: center;
+            padding: 20px 200px;
+            min-height: 30vh;
+			position: sticky;
+            display: flex;
+            flex-wrap: wrap;
+            background: #181818;
+            border: 1px solid rgb(101 101 101 / 15%);
+        }
+		.playbutton:before {
+			content: " ";
+			position: absolute;
+			left: 0;
+			top: 0;
+			width: 100%;
+			height: 100%;
+			box-sizing: border-box;
+						background-image: url(https://kbhgames.com/wp-content/uploads/2026/02/Rob-Brainrot-2.webp);
+						background-repeat: no-repeat;
+			background-size: cover;
+			filter: blur(50px) brightness(0.5);
+			z-index: -1;
+			
+			
+		}
+        .ptb img {
+             border-radius: 100px;
+			border: 3px solid #000000;
+            aspect-ratio: 1 / 1;
+            width: 180px;
+            height: 180px;
+        }
+		.btnplaynow {
+			background-color: #000000;
+			border: 1px solid #333333;
+			border-radius: 10px;
+			margin-left: 10px;
+			padding: 10px;
+		
+		}
+		.btnplaynow:hover {
+			box-shadow: inset 400px 0 0 0 #3e8e41;
+		}
+        #info {
+            padding: 0 7%;
+        }
+
+        ul.tabs {
+				padding: 3px;
+
+				border-radius: 5px 5px 0 0;
+				margin: auto;
+				padding: 5px 0 0px;
+				max-width: 1000px;
+
+        }
+
+        .tags li {
+            margin: 5px;
+        }
+
+        .tags {
+            display: flex;
+            flex-wrap: wrap;
+        }
+
+        .tags a,
+        .tags a:visited {
+            border: 1px solid #24617b;
+            font-size: .917em !important;
+            font-weight: 600;
+            padding: 8px;
+            -webkit-border-radius: 2px;
+            -moz-border-radius: 2px;
+            border-radius: 10px;
+        }
+
+        .playnowtext {
+            font-size: 50px;
+            color: white;
+            display: contents;
+            cursor: pointer;
+            padding: 30px 10px;
+            font-weight: 700;
+        }
+
+        #info-box {
+            padding: 5px 0 30px;
+			max-width: 1000px;
+			margin: 15px auto;
+        }
+
+        #info-box a {
+            color: #abd4fd;
+        }
+
+        #info-box ul {
+            line-height: 1.8em;
+        }
+
+.midbox {
+			font-size: 18px;
+			background-color: #242424;
+			text-align: left;
+			max-width: 100%;
+			margin: 0% 6%;
+			background: rgba(30, 30, 30, 0.8);
+			border: 1px solid rgb(101 101 101 / 15%);
+			border-radius: 16px;
+			padding: 1rem;
+			margin: 10px 0;
+			backdrop-filter: blur(12px);
+			-webkit-backdrop-filter: blur(12px);
+			box-shadow: 0 8px 24px rgba(0, 0, 0, 0.6);
+        }
+
+        .midbox h1 {
+            color: #e4e4e4;
+  
+        }
+
+        .tab-content {
+            padding: 10px
+        }
+
+        ul.tabs li {
+            color: #fafafa;
+            padding: 3px;
+			    text-align: center;
+            cursor: pointer;
+            width: 150px;
+            font-weight: 600;
+        }
+
+        ul.tabs li.current {
+               color: #EEE;
+			       text-align: center;
+				border-radius: 10px;
+				border: 1px solid #494949;
+				background: #181818;
+				padding: 7px;
+        }
+
+        .tab-content.current {
+            display: inherit;
+        }
+
+
+		.tab-content {
+			display: none;
+		}
+
+        @media (hover:none) {
+            .nomobile {
+                display: none;
+            }
+        }
+
+ @media screen and (max-width: 1600px) {
+            .playbutton {
+                padding: 20px 150px;
+            }
+        }
+
+        @media screen and (max-width: 1400px) {
+            .playbutton {
+                padding: 20px 100px;
+            }
+        }
+
+        @media screen and (max-width: 1200px) {
+            .playbutton {
+                padding: 20px 70px;
+            }
+        }
+
+        @media screen and (max-width: 979px) {
+            #info {
+                padding: 0 10px;
+            }
+            #extra-desc {
+                padding: 7px;
+            }
+            .playbutton {
+                margin: 10px;
+                padding: 20px 40px;
+                justify-content: center;
+            }
+      
+            ul.tabs {
+                display: none;
+            }
+            ul.tabs li {
+                width: 20%;
+            }
+        }
+
+        @media screen and (max-width: 768px) {
+            .playbutton {
+                padding: 20px 30px;
+            }
+        }
+
+        @media screen and (max-width: 480px) {
+            .playbutton {
+                padding: 20px 20px;
+            }
+			   .playnowtext {
+                font-size: 25px;
+            }
+        }
+
+        @media screen and (max-height: 430px) and (orientation: landscape) {
+            .playbutton {
+                padding: 15px 30px;
+                min-height: 25vh;
+            }
+        }
+
+        #how-to button {
+            font-weight: 600;
+        }
+		p#extra-desc {
+			padding: 0 7%;
+			text-align: left;
+		}
+			
+			
+			.gridofimages {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+    gap: 10px;
+    padding: 10px;
+}
+
+
+	@media only screen and (max-width: 768px) {
+			.dda,
+            .as2 {
+                display: none;
+			}
+	}
+
+
+
+
+
+
+
+   .dda{
+            min-height: 90px;
+            contain: layout style;
+        }
+		
+		
+   .align-right {
+            float: right;
+        }
+
+        #mySidebar {
+            height: 100%;
+            width: 180px;
+            background: #000;
+            position: fixed !important;
+            overflow: hidden;
+            z-index: 999999;
+        }
+
+        #mySidebar:hover {
+            overflow: auto;
+        }
+
+        a.sidebar-bar-item {
+            display: block;
+            padding: 5px;
+            color: #ddd !important;
+            text-decoration: none;
+        }
+
+        a.sidebar-bar-item:hover {
+            background: #19273b;
+            text-decoration: none;
+        }
+
+        #mySidebar::-webkit-scrollbar {
+            width: 7px;
+        }
+
+        #mySidebar::-webkit-scrollbar-thumb {
+            background: rgba(168, 168, 168, 0.8);
+        }
+
+        #searchform input[type="text"] {
+          border-radius: 2px;
+    width: 50%;
+    font-size: 18px;
+    height: 10px;
+    color: #ededed;
+    background-color: #000;
+    border: 1px solid #4b4b4b;
+    padding: 10px;
+        }
+
+        .navlink button {
+            margin: 0 10px;
+            color: #ededed;
+            background-color: #575757;
+            border: none;
+            border-radius: 5px;
+            padding: 5px;
+            font-size: x-large;
+            width: 55px;
+            display: none
+        }
+
+        .navlink button:focus {
+            outline: 0;
+        }
+
+
+        button.btn.btn-primary {
+              border-radius: 0px;
+				font-size: 16px;
+				height: 33px;
+				border: 0px solid #000;
+				background-color: #181818;
+				padding: 0 15px 0 15px;
+
+        }
+
+.searchbutton{
+	color: #fff;
+    border: 1px solid #645b5b;
+    background-color: #181818;
+    font-size: 30px;
+    margin-top: 10px;
+    padding: 20px;
+}
+
+        #info-box h3 {
+            padding: 20px 0 0;
+            margin: 0 0 20px;
+        }
+
+        .searchbar {
+       
+            width: 70%;
+        }
+
+        @media only screen and (max-width: 480px) {
+            #back-to-top,
+            .login {
+                display: none;
+            }
+            #how-to p,
+            #description p {
+                max-width: 100%;
+            }
+            #searchform input[type="text"] {
+                width: 155px;
+            }
+            .searchbar {
+                width: 0%;
+                padding: 0px
+            }
+            #info-box .align-right {
+                float: none;
+            }
+            #how-to,
+            #description {
+                max-width: 100%;
+            }
+            #extra-desc {
+                padding: 15px !important;
+            }
+            #topnav {
+                height: 60px;
+                padding: 10px;
+            }
+            #mySidebar {
+                overflow-y: auto;
+            }
+            .tagwrap {
+                padding: 1px
+            }
+            .s2,
+            .s,
+            .as,
+			.as2,
+            .rr {
+                display: none;
+            }
+			
+	
+
+        }
+
+        .rr {
+            margin: auto;
+            float: right;
+            padding: 10px;
+        }
+
+
+/* ===== TOP NAVBAR ===== */
+.top-nav {
+      position: fixed;
+      top: 0;
+      left: 0;
+      right: 0;
+      height: 56px;
+      background-color: #0f0f0f;
+      border-bottom: 1px solid #222;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 0 16px;
+      z-index: 1001;
+      box-sizing: border-box;
+    }
+
+    .nav-left {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+    }
+
+    /* PWA back/forward nav — hidden in browser, shown in standalone */
+    .pwa-nav-btn {
+      display: none;
+      background: none;
+      border: none;
+      color: #888;
+      font-size: 1rem;
+      cursor: pointer;
+      padding: 4px 2px;
+      margin: 0 -6px;
+      transition: color 0.2s;
+    }
+    .pwa-nav-btn:hover { color: #fff; }
+    .pwa-nav-btn:active { color: #ffc800; }
+
+    @media (display-mode: standalone) {
+      .pwa-nav-btn { display: inline-block; }
+      #install-app-link { display: none; }
+    }
+
+    .nav-right {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+    }
+
+    .menu-btn {
+      background: none;
+      border: none;
+      font-size: 1.5rem;
+      cursor: pointer;
+      color: #fff;
+    }
+
+    .nav-logo {
+      font-size: 1.4rem;
+      font-weight: bold;
+      color: #ffc800;
+      user-select: none;
+    }
+
+    /* ===== SEARCH BAR ===== */
+    .search-container {
+      display: flex;
+      align-items: center;
+      flex: 1;
+      max-width: 600px;
+      margin: 0 20px;
+      transition: all 0.3s ease;
+      position: relative;
+    }
+
+    .search-container form {
+      display: flex;
+      align-items: center;
+      width: 100%;
+      position: relative;
+    }
+
+    .search-container input {
+      flex: 1;
+      padding: 10px 50px 10px 16px;
+      border: 1px solid #333;
+      border-radius: 20px;
+      background-color: #121212;
+      color: #fff;
+      font-size: 1rem;
+      width: 100%;
+    }
+
+    .search-container input:focus {
+      outline: none;
+      border-color: #555;
+    }
+
+    .search-container button {
+      position: absolute;
+      right: 5px;
+      padding: 6px 12px;
+      border: none;
+      background-color: transparent;
+      color: #fff;
+      cursor: pointer;
+      border-radius: 20px;
+      font-size: 1.3rem;
+      transition: background-color 0.2s;
+    }
+
+    .search-container button:hover {
+      background-color: #303030;
+    }
+
+    /* ===== HEART ICON ===== */
+    .heart-btn {
+      background: none;
+      border: none;
+      cursor: pointer;
+      font-size: 2.5rem;
+      color: #fff;
+      transition: color 0.3s;
+      text-decoration: none;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .heart-btn:hover {
+      color: #ff0000;
+    }
+
+    /* ===== SIDEBAR ===== */
+    .wrapper {
+        display: flex;
+	    overflow: hidden;
+    }
+
+    .sidebar {
+      width: 50px;
+      background-color: #000;
+      border-right: 1px solid #222;
+      overflow-y: auto;
+      overflow-x: hidden;
+      position: fixed;
+      top: 0;
+      left: 0;
+      bottom: 0;
+      padding-top: 56px;
+      box-sizing: border-box;
+      z-index: 1000;
+      transition: width 0.3s ease;
+      /* Firefox scrollbar - hidden by default */
+      scrollbar-width: none;
+      scrollbar-color: transparent transparent;
+    }
+
+    .sidebar:hover,
+    .sidebar.expanded {
+      width: 200px;
+    }
+
+    .sidebar.hidden {
+      transform: translateX(-100%);
+    }
+
+    .sidebar:hover,
+    .sidebar.expanded {
+      scrollbar-width: thin;
+      scrollbar-color: #333 transparent;
+    }
+
+
+    .sidebar::-webkit-scrollbar {
+      width: 0px;
+      background: transparent;
+    }
+
+    .sidebar:hover::-webkit-scrollbar {
+      width: 8px;
+    }
+
+    .sidebar::-webkit-scrollbar-thumb {
+      background-color: transparent;
+      border-radius: 4px;
+    }
+
+    .sidebar:hover::-webkit-scrollbar-thumb {
+      background-color: #333;
+    }
+
+    .sidebar::-webkit-scrollbar-thumb:hover {
+      background-color: #444;
+    }
+
+    .navbar-collapse ul {
+      list-style: none;
+      flex-grow: 1;
+      padding: 10px 0;
+      background-color: #000;
+    }
+
+    .navbar-collapse ul li a {
+      display: flex;
+      align-items: center;
+      padding: 12px 15px;
+      color: #ccc;
+      text-decoration: none;
+      transition: background 0.2s, color 0.2s, padding 0.3s ease;
+      white-space: nowrap;
+    }
+
+    .sidebar:hover .navbar-collapse ul li a,
+    .sidebar.expanded .navbar-collapse ul li a {
+      padding: 12px 20px;
+    }
+
+    .navbar-collapse ul li a i {
+      min-width: 20px;
+      text-align: center;
+      font-size: 1.1rem;
+      margin-right: 0;
+      transition: margin 0.3s ease;
+    }
+
+    .sidebar:hover .navbar-collapse ul li a i,
+    .sidebar.expanded .navbar-collapse ul li a i {
+      margin-right: 12px;
+    }
+
+    .navbar-collapse ul li a span {
+      opacity: 0;
+      transition: opacity 0.3s ease;
+    }
+
+    .sidebar:hover .navbar-collapse ul li a span,
+    .sidebar.expanded .navbar-collapse ul li a span {
+      opacity: 1;
+    }
+
+    .navbar-collapse ul li a:hover {
+      background-color: #222;
+      color: #fff;
+    }
+
+    /* Footer links styling */
+    .footer-links {
+      font-size: 0.7rem;
+      color: #666;
+      padding: 8px 15px;
+      margin-top: 10px;
+      border-top: 1px solid #333;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      transition: padding 0.3s ease;
+    }
+
+    .sidebar:hover .footer-links,
+    .sidebar.expanded .footer-links {
+      padding: 8px 20px;
+    }
+
+    .footer-links a {
+      color: #666;
+      text-decoration: none;
+      transition: color 0.2s;
+      display: flex;
+      align-items: center;
+    }
+
+    .footer-links a i {
+      min-width: 20px;
+      text-align: center;
+      font-size: 0.9rem;
+      margin-right: 0;
+      transition: margin 0.3s ease;
+    }
+
+    .sidebar:hover .footer-links a i,
+    .sidebar.expanded .footer-links a i {
+      margin-right: 10px;
+    }
+
+    .footer-links a span {
+      opacity: 0;
+      transition: opacity 0.3s ease;
+    }
+
+    .sidebar:hover .footer-links a span,
+    .sidebar.expanded .footer-links a span {
+      opacity: 1;
+    }
+
+    .footer-links a:hover {
+      color: #999;
+    }
+
+    /* Section separators */
+    .section-separator {
+      height: 1px;
+      background-color: #333;
+      margin: 16px 20px;
+    }
+
+    /* ===== MAIN CONTENT ===== */
+    .main-content {
+      flex-grow: 1;
+      padding: 10px;
+      padding-top: 15px;
+      color: #fff;
+      margin-left: 50px;
+      transition: margin-left 0.15s ease, max-width 0.15s ease;
+      box-sizing: border-box;
+      max-width: calc(100vw - 50px);
+    }
+
+    .sidebar.hidden ~ .main-content {
+      margin-left: 0;
+      max-width: 100vw;
+    }
+
+    /* ===== OVERLAY for Mobile ===== */
+    .overlay {
+      display: none;
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100vh;
+      background: rgba(0, 0, 0, 0.6);
+      z-index: 999;
+    }
+
+    /* ===== MEDIA QUERIES ===== */
+    @media (max-width: 992px) {
+      .search-container {
+        max-width: 400px;
+      }
+    }
+
+    @media (max-width: 768px) {
+      .sidebar {
+        position: fixed;
+        transform: translateX(-100%);
+        width: 220px;
+      }
+
+      .sidebar.show {
+        transform: translateX(0);
+      }
+
+      .main-content {
+        margin-left: 0;
+        max-width: 100vw;
+      }
+
+      .overlay.show {
+        display: block;
+      }
+
+      .search-container {
+        max-width: 300px;
+        margin: 0 10px;
+      }
+
+      .search-container input {
+        font-size: 0.9rem;
+        padding: 6px 8px;
+      }
+
+      .search-container button {
+        padding: 6px 10px;
+      }
+    }
+
+    @media (max-width: 600px) {
+      .search-container {
+        max-width: 200px;
+      }
+
+      .search-container input {
+        font-size: 0.85rem;
+        padding: 5px 6px;
+      }
+    }
+
+    @media (max-width: 480px) {
+      .search-container {
+        display: none !important;
+      }
+
+      .search-icon-btn {
+        display: inline-block !important;
+        background: none;
+        border: none;
+        color: #fff;
+        font-size: 3rem;
+        cursor: pointer;
+        padding: 0;
+      }
+
+      .mobile-search {
+        display: none;
+        position: fixed;
+        top: 56px;
+        left: 0;
+        width: 100%;
+        background: #0f0f0f;
+        padding: 10px;
+        z-index: 1002;
+      }
+
+      .mobile-search form {
+        display: flex;
+        flex: 1;
+        justify-content: center;
+      }
+
+      .mobile-search input {
+        flex: 1;
+        max-width: 300px;
+        padding: 8px 10px;
+        background: #121212;
+        color: #fff;
+        border: 1px solid #333;
+        border-radius: 2px;
+      }
+
+      .mobile-search form button {
+        padding: 8px 12px;
+        background: #303030;
+        color: #fff;
+        border: none;
+        margin-left: 5px;
+        border-radius: 2px;
+      }
+
+      .mobile-search #close-mobile-search {
+        padding: 8px 12px;
+        background: #303030;
+        color: #fff;
+        border: none;
+        margin-left: 5px;
+        border-radius: 2px;
+      }
+
+      .mobile-search.show {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+      }
+    }
+	
+	
+
+</style>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="manifest" href="https://kbhgames.com/manifest.json">
+<link rel="shortcut icon" type="image/png" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQBAMAAADt3eJSAAAAMFBMVEU2Njb/xgCuih97ZSvZqg9LQzNcUDFsWy6JbyiWeSW5kxvEmxfjsQr2wAPPohPtuQYI+9kBAAAAVUlEQVR42mNgwA3SWQsgDBWem4JyjApODCqKzcILE4EMfTlmYUXGzYcYFEWYBUUCBYUYFBcaCzc2AkVUYjcLN04EKeaSFJQNBDLSWc2NTZkTyhiIAADOyRDIUV4GggAAAABJRU5ErkJggg==">
+<meta name='robots' content='max-image-preview:large' />
+	<style>img:is([sizes="auto" i], [sizes^="auto," i]) { contain-intrinsic-size: 3000px 1500px }</style>
+	<meta property="og:title" content="Rob Brainrot 2 Online"><meta property="og:image" content="https://kbhgames.com/wp-content/uploads/2026/02/Rob-Brainrot-2.webp"><link rel="canonical" href="https://kbhgames.com/game/rob-brainrot-2"><meta name="description" content="Rob Brainrot 2 is a casual simulation game that places players in a chaotic world where managing internet culture translates directly into...">
+		<style>
+			#wp-admin-bar-pvc-post-views .pvc-graph-container { padding-top: 6px; padding-bottom: 6px; position: relative; display: block; height: 100%; box-sizing: border-box; }
+			#wp-admin-bar-pvc-post-views .pvc-line-graph {
+				display: inline-block;
+				width: 1px;
+				margin-right: 1px;
+				background-color: #ccc;
+				vertical-align: baseline;
+			}
+			#wp-admin-bar-pvc-post-views .pvc-line-graph:hover { background-color: #eee; }
+			#wp-admin-bar-pvc-post-views .pvc-line-graph-0 { height: 1% }
+			#wp-admin-bar-pvc-post-views .pvc-line-graph-1 { height: 5% }
+			#wp-admin-bar-pvc-post-views .pvc-line-graph-2 { height: 10% }
+			#wp-admin-bar-pvc-post-views .pvc-line-graph-3 { height: 15% }
+			#wp-admin-bar-pvc-post-views .pvc-line-graph-4 { height: 20% }
+			#wp-admin-bar-pvc-post-views .pvc-line-graph-5 { height: 25% }
+			#wp-admin-bar-pvc-post-views .pvc-line-graph-6 { height: 30% }
+			#wp-admin-bar-pvc-post-views .pvc-line-graph-7 { height: 35% }
+			#wp-admin-bar-pvc-post-views .pvc-line-graph-8 { height: 40% }
+			#wp-admin-bar-pvc-post-views .pvc-line-graph-9 { height: 45% }
+			#wp-admin-bar-pvc-post-views .pvc-line-graph-10 { height: 50% }
+			#wp-admin-bar-pvc-post-views .pvc-line-graph-11 { height: 55% }
+			#wp-admin-bar-pvc-post-views .pvc-line-graph-12 { height: 60% }
+			#wp-admin-bar-pvc-post-views .pvc-line-graph-13 { height: 65% }
+			#wp-admin-bar-pvc-post-views .pvc-line-graph-14 { height: 70% }
+			#wp-admin-bar-pvc-post-views .pvc-line-graph-15 { height: 75% }
+			#wp-admin-bar-pvc-post-views .pvc-line-graph-16 { height: 80% }
+			#wp-admin-bar-pvc-post-views .pvc-line-graph-17 { height: 85% }
+			#wp-admin-bar-pvc-post-views .pvc-line-graph-18 { height: 90% }
+			#wp-admin-bar-pvc-post-views .pvc-line-graph-19 { height: 95% }
+			#wp-admin-bar-pvc-post-views .pvc-line-graph-20 { height: 100% }
+		</style>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org","@type": "WebApplication","name": "Rob Brainrot 2", "url": "https://kbhgames.com/game/rob-brainrot-2",
+ "description": "Rob Brainrot 2 is a casual simulation game that places players in a chaotic world where managing internet culture translates directly into...","applicationCategory": "Game","operatingSystem": "Web Browser, Windows, Linux, MacOS, iOS, Android",
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+  },
+	"thumbnailUrl": "https://kbhgames.com/wp-content/uploads/2026/02/Rob-Brainrot-2.webp",				
+				"applicationSubCategory": ["Adventure Game"]}
+</script>
+
+	 <script async src="https://www.googletagmanager.com/gtag/js?id=G-SRHSFW2NJT"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-SRHSFW2NJT');
+</script>
+	 
+<link rel="preconnect" href="https://pagead2.googlesyndication.com" crossorigin>
+        <link rel="preload" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
+        <noscript><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"></noscript>
+
+ 			
+        <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6866920588347480"
+     crossorigin="anonymous"></script>
+        </head>
+<body>
+<div class="top-nav">
+    <div class="nav-left">
+      <button class="menu-btn" id="toggle-btn">☰</button>
+      <button class="pwa-nav-btn" id="pwa-back" onclick="history.back()" title="Back"><i class="fa-solid fa-chevron-left"></i></button>
+      <button class="pwa-nav-btn" id="pwa-forward" onclick="history.forward()" title="Forward"><i class="fa-solid fa-chevron-right"></i></button>
+      <a href="https://kbhgames.com" class="nav-logo">KBHGames</a>
+    </div>
+
+    <div class="search-container" id="desktop-search">
+      <form role="search" class="form-search" method="get" action="https://kbhgames.com/">
+        <input type="text" name="s" placeholder="Search for a Game">
+        <button type="submit">⌕</button>
+      </form>
+    </div>
+
+    <div class="nav-right">
+     
+      <button class="search-icon-btn" id="search-icon-btn" style="display: none;">⌕</button>
+  
+      <a href="https://kbhgames.com/favorite" class="heart-btn" title="Favorites">♡</a>
+    </div>
+  </div>
+
+
+  <div class="mobile-search" id="mobile-search">
+    <form role="search" method="get" action="https://kbhgames.com/">
+      <input type="text" name="s" placeholder="Search..." />
+      <button type="submit">Search</button>
+    </form>
+    <button id="close-mobile-search">×</button>
+  </div>
+
+
+  <div class="wrapper">
+     <div class="sidebar" id="sidebar">
+      <div class="navbar-collapse">
+        <ul class="navbar-nav">
+          <li><a href="https://kbhgames.com/new"><i class="fa-solid fa-star"></i><span>New Games</span></a></li>
+          <li><a href="https://kbhgames.com/best-new-games"><i class="fa-solid fa-crown"></i><span>Best of New</span></a></li>
+          <li><a href="https://kbhgames.com/trending"><i class="fa-solid fa-fire"></i><span>Trending</span></a></li>
+          <li><a href="https://kbhgames.com/best-games"><i class="fa-solid fa-heart"></i><span>Most Liked</span></a></li>
+		  	  <li><a href="https://kbhgames.com/featured"><i class="fa-solid fa-trophy"></i><span>Featured</span></a></li>
+		  	  <li><a href="https://kbhgames.com/random"><i class="fa-solid fa-shuffle"></i><span>Random Game</span></a></li>
+		  <li><a href="https://kbhgames.com/tag"><i class="fa-solid fa-tags"></i><span>Tags</span></a></li>
+		  <li><a href="#" id="install-app-link"><i class="fa-solid fa-desktop"></i><span>Install App</span></a></li>
+        </ul>
+        
+        <div class="section-separator"></div>
+        
+        <ul class="navbar-nav">
+          <li><a href="https://kbhgames.com/tag/music"><i class="fa-solid fa-music"></i><span>Music</span></a></li>
+          <li><a href="https://kbhgames.com/tag/action"><i class="fa-solid fa-bolt"></i><span>Action</span></a></li>
+          <li><a href="https://kbhgames.com/tag/puzzle"><i class="fa-solid fa-puzzle-piece"></i><span>Puzzle</span></a></li>
+          <li><a href="https://kbhgames.com/tag/2-player"><i class="fa-solid fa-user-group"></i><span>2 Players</span></a></li>
+          <li><a href="https://kbhgames.com/tag/sports"><i class="fa-solid fa-futbol"></i><span>Sports</span></a></li>
+          <li><a href="https://kbhgames.com/tag/shooting"><i class="fa-solid fa-crosshairs"></i><span>Shooting</span></a></li>
+          <li><a href="https://kbhgames.com/tag/arcade"><i class="fa-solid fa-gamepad"></i><span>Arcade</span></a></li>
+		      <li><a href="https://kbhgames.com/tag/friday-night-funkin"><i class="fa-solid fa-microphone-lines"></i><span>Friday Night Funkin</span></a></li>
+          <li><a href="https://kbhgames.com/tag/3d"><i class="fa-solid fa-cube"></i><span>3D</span></a></li>
+		            <li><a href="https://kbhgames.com/tag/casual"><i class="fa-solid fa-couch"></i><span>Casual</span></a></li>
+          <li><a href="https://kbhgames.com/tag/car"><i class="fa-solid fa-car"></i><span>Car</span></a></li>
+          <li><a href="https://kbhgames.com/tag/strategy"><i class="fa-solid fa-chess"></i><span>Strategy</span></a></li>
+          <li><a href="https://kbhgames.com/tag/fighting"><i class="fa-solid fa-hand-fist"></i><span>Fighting</span></a></li>
+          <li><a href="https://kbhgames.com/tag/simulation"><i class="fa-solid fa-gears"></i><span>Simulation</span></a></li>
+          <li><a href="https://kbhgames.com/tag/platformer"><i class="fa-solid fa-person-running"></i><span>Platformer</span></a></li>
+          <li><a href="https://kbhgames.com/tag/educational"><i class="fa-solid fa-graduation-cap"></i><span>Educational</span></a></li>
+          <li><a href="https://kbhgames.com/tag/racing"><i class="fa-solid fa-flag-checkered"></i><span>Racing</span></a></li>
+          <li><a href="https://kbhgames.com/tag/funny"><i class="fa-solid fa-face-laugh"></i><span>Funny</span></a></li>
+          <li><a href="https://kbhgames.com/tag/horror"><i class="fa-solid fa-ghost"></i><span>Horror</span></a></li>
+          <li><a href="https://kbhgames.com/tag/retro"><i class="fa-solid fa-clock-rotate-left"></i><span>Retro</span></a></li>
+          <li><a href="https://kbhgames.com/tag/multiplayer"><i class="fa-solid fa-users"></i><span>Multiplayer</span></a></li>
+          <li><a href="https://kbhgames.com/tag/running"><i class="fa-solid fa-person-walking"></i><span>Run</span></a></li>
+          <li><a href="https://kbhgames.com/tag/board"><i class="fa-solid fa-chess-board"></i><span>Board</span></a></li>
+          <li><a href="https://kbhgames.com/tag/card"><i class="fa-solid fa-layer-group"></i><span>Card</span></a></li>
+          <li><a href="https://kbhgames.com/tag/cartoon"><i class="fa-solid fa-palette"></i><span>Cartoon</span></a></li>
+          <li><a href="https://kbhgames.com/tag/skill"><i class="fa-solid fa-brain"></i><span>Skill</span></a></li>
+          <li><a href="https://kbhgames.com/tag/download"><i class="fa-solid fa-download"></i><span>Download</span></a></li>
+        </ul>
+        <div class="footer-links">
+          <a href="https://kbhgames.com/about"><i class="fa-solid fa-circle-info"></i><span>About</span></a>
+          <a href="https://kbhgames.com/terms-of-use"><i class="fa-solid fa-file-contract"></i><span>Terms</span></a>
+          <a href="https://kbhgames.com/privacy"><i class="fa-solid fa-shield-halved"></i><span>Privacy</span></a>
+        </div>
+      </div>
+    </div>
+
+    <div class="overlay" id="overlay"></div>
+
+
+
+<div class="main-content" id="content">
+
+<ul id="breadcrumb" vocab="https://schema.org/" typeof="BreadcrumbList">
+  <li property="itemListElement" typeof="ListItem">
+    <a property="item" typeof="WebPage" href="https://kbhgames.com">
+      <span property="name">KBHGames</span></a>
+    <meta property="position" content="1">
+  </li> 
+
+
+      
+         
+  
+   
+    
+  
+     
+
+  
+  	<li property='itemListElement' typeof='ListItem'>
+    <a property='item' typeof='WebPage' href='https://kbhgames.com/tag/adventure'>
+      <span property='name'>
+	  Adventure	  </span></a>
+    <meta property='position' content='2'>
+  </li>
+  
+  
+     
+  
+      
+  
+</ul>
+<div id="playscreen">
+		
+
+
+<ins class="adsbygoogle"
+     style="display:inline-block;min-width:380px;max-width:970px;width:100%;height:90px"
+     data-ad-client="ca-pub-6866920588347480"
+     data-ad-slot="8221213457"></ins>
+<script>
+     (adsbygoogle = window.adsbygoogle || []).push({});
+</script>
+
+
+
+
+
+		<div id="playgame">
+	
+
+         <div class="gamehead">
+		 <h1>Rob Brainrot 2</h1>
+                          <div class="score-button"><div class='watch-action'><div class='watch-position align-left'><a class='lbg-style1 like-169095 jlk' href='https://kbhgames.com/wp-admin/admin-ajax.php?action=wti_like_post_process_vote&amp;task=like&amp;post_id=169095&amp;nonce=cf61f1d695' data-task='like' data-post_id='169095' data-nonce='cf61f1d695' rel='nofollow'><div class='action-like'><div class='icon icon-thumbs-up'><div style='display: inline;padding-left:5px'>60</div></div></div></a></div> <div class='status-169095 status align-left'></div></div><div class='wti-clear'></div></div>
+        </div>
+   
+			
+		<div id="game">
+	
+				<div class="playbutton">
+<div class="playnowtext" data-id="169095"  >
+		<div class="ptb"><img src="https://kbhgames.com/wp-content/uploads/2026/02/Rob-Brainrot-2.webp" width="180" height="180" loading="eager" alt="Rob Brainrot 2"></div>
+		<span class="btnplaynow">&#9658; Play Now!</span></div>
+</div>
+
+</div>
+
+		</div>
+
+		
+<ins class="adsbygoogle"
+     style="display:inline-block;min-width:380px;max-width:970px;width:100%;height:90px"
+     data-ad-client="ca-pub-6866920588347480"
+     data-ad-slot="8027897054"></ins>
+<script>
+     (adsbygoogle = window.adsbygoogle || []).push({});
+</script>
+
+</div>
+	
+<div class="tag-carousel tag-carousel2">
+   <span class="sf alignleft">You might also Like</span>
+   <div id="related" class="slider">
+   
+
+	      <div class="boxInner2">
+         <a href="https://kbhgames.com/game/brainrot-mega-parkour">
+            <img class="lazy" src="/m.svg" data-src="https://kbhgames.com/wp-content/uploads/2025/10/Brainrot-Mega-Parkour.webp"  width="180" height="180">
+            <div class="titleBox">Brainrot Mega Parkour</div>
+         </a>
+      </div>
+
+		      <div class="boxInner2">
+         <a href="https://kbhgames.com/game/dta-open-world-knight-versus-brainrot">
+            <img class="lazy" src="/m.svg" data-src="https://kbhgames.com/wp-content/uploads/2025/07/dta-open-world-knight-versus-brainrot.webp"  width="180" height="180">
+            <div class="titleBox">DTA. Open World: Knight versus Brainrot</div>
+         </a>
+      </div>
+
+		      <div class="boxInner2">
+         <a href="https://kbhgames.com/game/meme-beatdown">
+            <img class="lazy" src="/m.svg" data-src="https://kbhgames.com/wp-content/uploads/2025/11/Meme-Beatdown.webp"  width="180" height="180">
+            <div class="titleBox">Meme Beatdown</div>
+         </a>
+      </div>
+
+		      <div class="boxInner2">
+         <a href="https://kbhgames.com/game/italian-brainrot-meme-sandbox">
+            <img class="lazy" src="/m.svg" data-src="https://kbhgames.com/wp-content/uploads/2025/05/Italian-Brainrot-Meme-Sandbox.webp"  width="180" height="180">
+            <div class="titleBox">Italian Brainrot Meme Sandbox</div>
+         </a>
+      </div>
+
+		      <div class="boxInner2">
+         <a href="https://kbhgames.com/game/meme-mukbang-asmr-game">
+            <img class="lazy" src="/m.svg" data-src="https://kbhgames.com/wp-content/uploads/2025/07/Meme-Mukbang-ASMR-Game.webp"  width="180" height="180">
+            <div class="titleBox">Meme Mukbang ASMR Game</div>
+         </a>
+      </div>
+
+		   
+     
+
+
+		
+      <div class="left-button onecol" style="display: block;"></div>
+      <div class="right-button onecol" style="display: block;"></div>
+   </div>
+</div>
+		<!-- Fetched from cache -->
+<div class="midbox">
+
+	<ul class="tabs">
+	
+	
+
+			</ul>
+	<div id="info" class="tab-content current">
+
+<div id="info-box">
+
+<ul class="tags"><li><a href="https://kbhgames.com/tag/3d">3D</a></li><li><a href="https://kbhgames.com/tag/adventure">Adventure</a></li><li><a href="https://kbhgames.com/tag/brainrot">Brainrot</a></li><li><a href="https://kbhgames.com/tag/meme">Meme</a></li></ul>
+
+<!-- 				<div class="rr">
+					<ins class="adsbygoogle"
+						 style="display:inline-block;width:300px;height:250px"
+						 data-ad-client="ca-pub-6866920588347480"
+						 data-ad-slot="3340013601"></ins>
+					<script>
+						 (adsbygoogle = window.adsbygoogle || []).push({});
+					</script>
+				</div>
+ -->
+
+
+<div id="description">
+
+<p>esteban plays this game 24/7 bro steal a sigma </p>
+
+
+
+
+</div>
+
+
+
+
+
+
+</div>
+	</div>
+
+
+	</div>
+ <div class="bottom">
+
+		 
+<div class="tag-carousel tag-carousel2 nomobile">
+		 <span class="sf alignleft">New Games</span>
+            <div class="more"><a href="https://kbhgames.com/new">(See More)</a></div>
+		 <div id="new-games" class="slider">
+			 <div class="left-button onecol" style="display: none;"></div> <div class="right-button onecol"></div>
+			 </div>  
+ </div>
+
+<div class="tag-carousel tag-carousel2 nomobile">
+		 <span class="sf alignleft">Popular Games</span>
+            <div class="more"><a href="https://kbhgames.com/best-games">(See More)</a></div>
+			 <div id="popular" class="slider">
+			<div class="left-button onecol" style="display: none;"></div> <div class="right-button onecol"></div>
+</div>  
+ </div>
+</div>
+
+<script defer src='https://kbhgames.com/wp-content/themes/v1/js/jquery-3.4.1.min.js'></script>
+
+	 
+
+		</div>
+	</div>
+
+<script>
+    const sidebar = document.getElementById("sidebar");
+    const toggleBtn = document.getElementById("toggle-btn");
+    const overlay = document.getElementById("overlay");
+    const searchIconBtn = document.getElementById("search-icon-btn");
+    const mobileSearch = document.getElementById("mobile-search");
+    const closeMobileSearch = document.getElementById("close-mobile-search");
+
+    // Initialize sidebar state based on screen size
+    if (window.innerWidth <= 768) {
+      sidebar.classList.add("hidden");
+    }
+
+    function toggleSidebar() {
+      if (window.innerWidth <= 768) {
+        const isOpen = sidebar.classList.contains("show");
+        if (isOpen) {
+          sidebar.classList.remove("show");
+          sidebar.classList.remove("expanded");
+          overlay.classList.remove("show");
+        } else {
+          sidebar.classList.remove("hidden");
+          sidebar.classList.add("show");
+          sidebar.classList.add("expanded");
+          overlay.classList.add("show");
+        }
+      } else {
+        sidebar.classList.toggle("expanded");
+      }
+    }
+
+    function showMobileSearch() {
+      mobileSearch.classList.add("show");
+    }
+
+    function hideMobileSearch() {
+      mobileSearch.classList.remove("show");
+    }
+
+    toggleBtn.addEventListener("click", toggleSidebar);
+    overlay.addEventListener("click", toggleSidebar);
+    
+    if (searchIconBtn) {
+      searchIconBtn.addEventListener("click", showMobileSearch);
+    }
+    
+    if (closeMobileSearch) {
+      closeMobileSearch.addEventListener("click", hideMobileSearch);
+    }
+
+    // Collapse sidebar when Play Now button is clicked
+    const btnPlayNow = document.querySelector(".btnplaynow");
+
+    if (btnPlayNow) {
+      btnPlayNow.addEventListener("click", () => {
+        if (window.innerWidth <= 768) {
+          // Mobile: hide overlay sidebar
+          sidebar.classList.remove("show");
+          sidebar.classList.remove("expanded");
+          overlay.classList.remove("show");
+        } else {
+          // Desktop: collapse sidebar to icon-only
+          sidebar.classList.remove("expanded");
+        }
+      });
+    }
+
+    window.addEventListener("resize", () => {
+      if (window.innerWidth > 768) {
+        sidebar.classList.remove("show");
+        sidebar.classList.remove("expanded");
+        overlay.classList.remove("show");
+      }
+    });
+  </script>
+
+<script>
+// PWA Install / Desktop Bookmark
+(function() {
+    var deferredPrompt = null;
+    var installLink = document.getElementById('install-app-link');
+
+    // Register service worker
+    if ('serviceWorker' in navigator) {
+        navigator.serviceWorker.register('/sw.js').catch(function() {});
+    }
+
+    // Capture the install prompt
+    window.addEventListener('beforeinstallprompt', function(e) {
+        e.preventDefault();
+        deferredPrompt = e;
+    });
+
+    // Handle click
+    if (installLink) {
+        installLink.addEventListener('click', function(e) {
+            e.preventDefault();
+            if (deferredPrompt) {
+                deferredPrompt.prompt();
+                deferredPrompt.userChoice.then(function() {
+                    deferredPrompt = null;
+                });
+            } else {
+                var isMac = navigator.platform.toUpperCase().indexOf('MAC') >= 0;
+                var key = isMac ? 'Cmd+D' : 'Ctrl+D';
+                alert('Press ' + key + ' to bookmark KBH Games, or use your browser menu to "Install" or "Add to Home Screen".');
+            }
+        });
+    }
+
+    // Hide after install
+    window.addEventListener('appinstalled', function() {
+        deferredPrompt = null;
+    });
+})();
+</script>
+
+<script type="text/javascript">
+/* <![CDATA[ */
+	var relevanssi_rt_regex = /(&|\?)_(rt|rt_nonce)=(\w+)/g
+	var newUrl = window.location.search.replace(relevanssi_rt_regex, '')
+	if (newUrl.substr(0, 1) == '&') {
+		newUrl = '?' + newUrl.substr(1)
+	}
+	history.replaceState(null, null, window.location.pathname + newUrl + window.location.hash)
+/* ]]> */
+</script>
+<link rel='stylesheet' id='dashicons-css' href='https://kbhgames.com/wp-includes/css/dashicons.min.css' type='text/css' media='all' />
+<link rel='stylesheet' id='post-views-counter-frontend-css' href='https://kbhgames.com/wp-content/plugins/post-views-counter/css/frontend.css?ver=1.7.3' type='text/css' media='all' />
+<script type="text/javascript" defer src="https://kbhgames.com/wp-content/plugins/post-views-counter-pro/js/crawler-detect.js?ver=1.7.3" id="post-views-counter-pro-crawler-detect-js"></script>
+<script type="text/javascript" id="post-views-counter-pro-frontend-js-before">
+/* <![CDATA[ */
+var pvcpArgsFrontend = {"mode":"ajax","content":{"type":"post","subtype":"post","data":169095},"contentActive":false,"requestURL":"https:\/\/kbhgames.com\/wp-content\/plugins\/post-views-counter-pro\/includes\/ajax.php","nonce":"88cb6a9b6e","dataStorage":"cookieless","blockAI":true,"blockBots":false,"multisite":false,"path":"\/","domain":"","adminAjax":"https:\/\/kbhgames.com\/wp-admin\/admin-ajax.php","nonceCount":"429b338db6","manualCountOnClick":true};
+/* ]]> */
+</script>
+<script type="text/javascript" defer src="https://kbhgames.com/wp-content/plugins/post-views-counter-pro/js/frontend.js?ver=1.7.3" id="post-views-counter-pro-frontend-js"></script>
+
+
+<noscript id="deferred-styles">
+<link rel="stylesheet" type="text/css" href="https://kbhgames.com/wp-content/themes/v1/style.css">
+</noscript>
+    <script>
+      var loadDeferredStyles = function() {
+        var addStylesNode = document.getElementById("deferred-styles");
+        var replacement = document.createElement("div");
+        replacement.innerHTML = addStylesNode.textContent;
+        document.body.appendChild(replacement);
+        addStylesNode.parentElement.removeChild(addStylesNode);
+      };
+      var raf = window.requestAnimationFrame || window.mozRequestAnimationFrame ||
+          window.webkitRequestAnimationFrame || window.msRequestAnimationFrame;
+      if (raf) raf(function() { window.setTimeout(loadDeferredStyles, 0); });
+      else window.addEventListener('load', loadDeferredStyles);
+    </script>
+	
+<script defer src="https://kbhgames.com/wp-content/themes/v1/js/bottom-all.js"></script>
+<script defer src="https://kbhgames.com/wp-content/themes/v1/js/bottom-single.js?326533343"></script>
+
+<div id="modal-login" class="ml-modal fade" tabindex="-1" role="dialog" aria-hidden="true"></div>
+
+
+<!-- Back to Top Button -->
+<button id="back-to-top" aria-label="Back to top" style="
+  display:none;
+  position:fixed;
+  bottom:30px;
+  right:30px;
+  z-index:9999;
+  width:44px;
+  height:44px;
+  border:1px solid #333;
+  border-radius:10px;
+  background:#181818;
+  color:#ededed;
+  font-size:18px;
+  cursor:pointer;
+  transition:background .25s,border-color .25s,opacity .3s;
+  opacity:0;
+  box-shadow:0 2px 10px rgba(0,0,0,.4);
+"><i class="fa-solid fa-arrow-up"></i></button>
+<script>
+(function(){
+  var btn=document.getElementById('back-to-top');
+  var visible=false;
+  var ticking=false;
+  window.addEventListener('scroll',function(){
+    if(!ticking){
+      ticking=true;
+      requestAnimationFrame(function(){
+        if(window.scrollY>600){
+          if(!visible){btn.style.display='block';setTimeout(function(){btn.style.opacity='1'},10);visible=true;}
+        }else{
+          if(visible){btn.style.opacity='0';setTimeout(function(){btn.style.display='none'},300);visible=false;}
+        }
+        ticking=false;
+      });
+    }
+  });
+  btn.addEventListener('click',function(){window.scrollTo({top:0,behavior:'smooth'})});
+  btn.addEventListener('mouseenter',function(){btn.style.background='#ffc600';btn.style.borderColor='#ffc600';btn.style.color='#000'});
+  btn.addEventListener('mouseleave',function(){btn.style.background='#181818';btn.style.borderColor='#333';btn.style.color='#ededed'});
+})();
+</script>
+
+</body>
+</html>
